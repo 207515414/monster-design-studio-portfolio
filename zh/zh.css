@@ -965,3 +965,6 @@ a {
 .button{position:relative;overflow:hidden}.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}@keyframes rip{to{transform:scale(4);opacity:0}}
 
 .scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#c9a227,#25d366);z-index:999}
+
+.work-card,.capability-card,.proof-card,.service-card{contain:layout paint}
+img{content-visibility:auto}
