@@ -1072,7 +1072,7 @@ body.preview-home .production-method li strong{transition:color .5s}
 body.preview-home .mobile-anchor-nav{display:none}
 body.preview-home #selected-work,body.preview-home #capabilities,body.preview-home #process,body.preview-home #contact{scroll-margin-top:76px}
 /* 5. Email on its own larger line */
-body.preview-home .brief-actions .contact-email{flex:0 0 100%;font-size:clamp(20px,2.6vw,27px);font-weight:700;letter-spacing:.01em;padding-bottom:20px;border-bottom:1px solid rgba(200,161,90,.3)}
+body.preview-home .brief-actions .contact-email{flex:0 0 100%;font-size:17px;font-weight:600;letter-spacing:0;text-transform:none;padding-bottom:18px;border-bottom:1px solid rgba(200,161,90,.3);white-space:nowrap}
 body.preview-home .footer-contact{display:flex;flex-direction:column;gap:16px}
 body.preview-home .footer-contact a b{font-size:20px}
 @media(max-width:820px){
@@ -1087,3 +1087,6 @@ body.preview-home .footer-contact a b{font-size:20px}
  body.preview-home .site-footer{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:reduce){body.preview-home .whatsapp-float{transition:none}}
+
+body.preview-home .brief-actions .contact-email b{text-transform:none;font-weight:600}
+body.preview-home .footer-contact a b{text-transform:none;font-size:16px}
