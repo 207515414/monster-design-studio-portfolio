@@ -387,3 +387,12 @@ document.addEventListener('click',function(e){var b=e.target.closest('.button,.c
     b.appendChild(s);setTimeout(function(){s.remove();},650);
   });
 })();
+
+// Aesthetic fix: hide WhatsApp float while hero (with its own CTA) is on screen
+(function(){
+  var hero=document.querySelector('.preview-home .conversion-hero');
+  if(!hero||!('IntersectionObserver' in window)){document.body.classList.remove('hero-inview');return;}
+  new IntersectionObserver(function(es){
+    es.forEach(function(e){document.body.classList.toggle('hero-inview',e.isIntersecting);});
+  },{threshold:.18}).observe(hero);
+})();

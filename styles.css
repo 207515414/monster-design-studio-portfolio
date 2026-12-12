@@ -1040,3 +1040,50 @@ body.preview-home .reveal-up.in{opacity:1;transform:none}
  body.preview-home .hero-scroll{display:none}
 }
 @media(prefers-reduced-motion:reduce){body.preview-home *{animation:none!important;transition:none!important}body.preview-home .reveal-up,body.preview-home h1 .w{opacity:1;transform:none}}
+
+/* ===== Aesthetic fix 2026-12-12: one green, breathing room, mobile anchors ===== */
+/* 1. Gold primary buttons; WhatsApp green lives only on the floating button */
+body.preview-home .button.primary{background:linear-gradient(135deg,#e3c07f,#c8a15a 55%,#a97f3d);color:#171106;box-shadow:0 14px 34px rgba(200,161,90,.28)}
+body.preview-home .button.primary:hover{box-shadow:0 18px 42px rgba(200,161,90,.4)}
+body.preview-home .scroll-progress{background:linear-gradient(90deg,#a97f3d,#e3c07f)}
+body.preview-home .whatsapp-float{transition:opacity .45s ease,transform .45s ease,visibility .45s}
+body.preview-home.hero-inview .whatsapp-float{opacity:0;visibility:hidden;transform:translateY(16px) scale(.94);pointer-events:none;animation:none}
+/* 2. Work captions: project type / use */
+body.preview-home .work-card small{display:block;margin-top:9px;color:rgba(243,234,217,.82);font-size:13.5px;line-height:1.55;letter-spacing:.02em}
+body.preview-home .walk-card figcaption em{display:block;color:#c8a15a;font-style:normal;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px}
+body.preview-home .walk-card figcaption small{display:block;color:rgba(243,234,217,.85);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;font-size:13.5px;margin-top:8px}
+/* 3. Services / process breathing room + entrance highlight (replays via .in toggle) */
+body.preview-home .capability-split .section-shell{padding-top:132px;padding-bottom:132px}
+body.preview-home .capability-grid{gap:24px;margin-top:56px}
+body.preview-home .capability-card{padding:44px 38px 40px;min-height:340px;display:flex;flex-direction:column}
+body.preview-home .capability-card h3{margin:18px 0 14px}
+body.preview-home .capability-card p{line-height:1.85}
+body.preview-home .capability-links{margin-top:auto;padding-top:28px;display:grid;gap:10px}
+body.preview-home .capability-card.reveal-up.in{transform:translateY(-5px);border-color:rgba(200,161,90,.75);background:linear-gradient(165deg,#1d1811,#14110d 65%);box-shadow:0 26px 54px rgba(0,0,0,.42),inset 0 1px 0 rgba(227,192,127,.22)}
+body.preview-home .cad-support{margin-top:36px}
+body.preview-home .production-method{padding-top:132px;padding-bottom:132px}
+body.preview-home .production-method ol{margin:60px 0 36px}
+body.preview-home .production-method li{padding:72px 26px 8px 0;line-height:1.75}
+body.preview-home .production-method li::before{content:"";position:absolute;top:20px;left:0;width:13px;height:13px;border-radius:50%;background:#0c0b09;border:2px solid rgba(200,161,90,.45);transition:background .5s,border-color .5s,box-shadow .5s}
+body.preview-home .production-method li.in::before{background:#c8a15a;border-color:#e3c07f;box-shadow:0 0 0 7px rgba(200,161,90,.16)}
+body.preview-home .production-method li.in strong{color:#e3c07f}
+body.preview-home .production-method li strong{transition:color .5s}
+/* 4. Mobile bottom anchor bar */
+body.preview-home .mobile-anchor-nav{display:none}
+body.preview-home #selected-work,body.preview-home #capabilities,body.preview-home #process,body.preview-home #contact{scroll-margin-top:76px}
+/* 5. Email on its own larger line */
+body.preview-home .brief-actions .contact-email{flex:0 0 100%;font-size:clamp(20px,2.6vw,27px);font-weight:700;letter-spacing:.01em;padding-bottom:20px;border-bottom:1px solid rgba(200,161,90,.3)}
+body.preview-home .footer-contact{display:flex;flex-direction:column;gap:16px}
+body.preview-home .footer-contact a b{font-size:20px}
+@media(max-width:820px){
+ body.preview-home .capability-split .section-shell,body.preview-home .production-method{padding-top:92px;padding-bottom:92px}
+ body.preview-home .capability-card{padding:36px 28px;min-height:0}
+ body.preview-home .production-method li{padding:24px 0 24px 34px}
+ body.preview-home .production-method li::before{top:30px}
+ body.preview-home .mobile-anchor-nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:97;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(16,14,11,.88);backdrop-filter:blur(16px);border:1px solid rgba(200,161,90,.4);border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+ body.preview-home .mobile-anchor-nav a{color:#f3ead9;text-align:center;padding:15px 4px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+ body.preview-home .mobile-anchor-nav a:active{color:#e3c07f;background:rgba(200,161,90,.14)}
+ body.preview-home .whatsapp-float{bottom:calc(84px + env(safe-area-inset-bottom))}
+ body.preview-home .site-footer{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){body.preview-home .whatsapp-float{transition:none}}
