@@ -958,3 +958,5 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+.hero-media video{width:100%;height:100%;object-fit:cover;display:block}
