@@ -272,10 +272,7 @@ function observeReveals() {
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
+        entry.target.classList.toggle("visible", entry.isIntersecting);
       });
     },
     { threshold: 0.12 },
@@ -319,7 +316,7 @@ document.querySelectorAll("[data-track]").forEach((link) => {
 
 
 // 2026-12-12 motion
-(function(){var bar=document.querySelector('.scroll-progress');addEventListener('scroll',function(){var h=document.documentElement;if(bar)bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});var items=document.querySelectorAll('.work-card,.capability-card,.promise-bar div,.production-method li');items.forEach(function(el,i){el.classList.add('reveal-up');el.style.transitionDelay=(i%4*90)+'ms';});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});items.forEach(function(el){io.observe(el);});}else{items.forEach(function(el){el.classList.add('in');});}document.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,start=0;var t=setInterval(function(){start++;el.textContent=start;if(start>=end)clearInterval(t);},220);});setTimeout(function(){items.forEach(function(el){el.classList.add('in');});},3500);})();
+(function(){var bar=document.querySelector('.scroll-progress');addEventListener('scroll',function(){var h=document.documentElement;if(bar)bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});var items=document.querySelectorAll('.work-card,.capability-card,.promise-bar div,.production-method li');items.forEach(function(el,i){el.classList.add('reveal-up');el.style.transitionDelay=(i%4*90)+'ms';});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('in',e.isIntersecting);});},{threshold:.12});items.forEach(function(el){io.observe(el);});}else{items.forEach(function(el){el.classList.add('in');});}document.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,start=0;var t=setInterval(function(){start++;el.textContent=start;if(start>=end)clearInterval(t);},220);});})();
 // preview parity: word title, parallax, magnetic, ripple, process line
 (function(){var h=document.querySelector('.conversion-hero h1');if(h&&!h.dataset.split){h.dataset.split=1;var words=h.textContent.trim().split(/\s+/);h.innerHTML=words.map(function(w,i){return '<span class="w" style="animation-delay:'+(i*90)+'ms">'+w+'</span>';}).join(' ');}
 if(matchMedia('(pointer:fine)').matches){addEventListener('scroll',function(){var y=scrollY;document.querySelectorAll('.work-card img').forEach(function(img){var r=img.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)img.style.translate='0 '+((r.top-innerHeight/2)*-.03)+'px';});var ol=document.querySelector('.production-method ol');if(ol){var r=ol.getBoundingClientRect();var p=Math.min(100,Math.max(0,(innerHeight-r.top)/r.height*100));ol.style.setProperty('--line',p+'%');}},{passive:true});
