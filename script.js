@@ -317,3 +317,6 @@ document.querySelectorAll("[data-track]").forEach((link) => {
   });
 });
 
+
+// 2026-12-12 motion
+(function(){var bar=document.querySelector('.scroll-progress');addEventListener('scroll',function(){var h=document.documentElement;if(bar)bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});var items=document.querySelectorAll('.work-card,.capability-card,.promise-bar div,.production-method li');items.forEach(function(el,i){el.classList.add('reveal-up');el.style.transitionDelay=(i%4*90)+'ms';});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});items.forEach(function(el){io.observe(el);});}else{items.forEach(function(el){el.classList.add('in');});}document.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,start=0;var t=setInterval(function(){start++;el.textContent=start;if(start>=end)clearInterval(t);},220);});setTimeout(function(){items.forEach(function(el){el.classList.add('in');});},3500);})();
