@@ -963,3 +963,5 @@ a {
 .hero h1 .w{display:inline-block;opacity:0;transform:translateY(36px);animation:wordUp .8s ease forwards}@keyframes wordUp{to{opacity:1;transform:none}}
 .proof-card img,.service-image img{transition:transform .8s ease}.proof-card:hover img,.service-card:hover img{transform:scale(1.06)}
 .button{position:relative;overflow:hidden}.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}@keyframes rip{to{transform:scale(4);opacity:0}}
+
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#c9a227,#25d366);z-index:999}
