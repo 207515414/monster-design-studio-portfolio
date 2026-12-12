@@ -959,7 +959,7 @@ dialog{animation:dlgIn .35s ease} @keyframes dlgIn{from{opacity:0;transform:scal
 img{content-visibility:auto}
 
 /* ===== Preview parity: dark immersive homepage ===== */
-body.preview-home{background:#0c0b09;color:#f3ead9;font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+body.preview-home{background:#0c0b09;color:#f3ead9;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
 body.preview-home .site-header{position:fixed;inset:0 0 auto;z-index:90;background:linear-gradient(rgba(12,11,9,.82),rgba(12,11,9,0));backdrop-filter:blur(14px);color:#f3ead9;border:0}
 body.preview-home .site-header a{color:#f3ead9}
 body.preview-home .brand i{color:#c8a15a;font-style:italic}
