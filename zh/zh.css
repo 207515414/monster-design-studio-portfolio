@@ -960,3 +960,6 @@ a {
 }
 
 .hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(36px);animation:wordUp .8s ease forwards}@keyframes wordUp{to{opacity:1;transform:none}}
+.proof-card img,.service-image img{transition:transform .8s ease}.proof-card:hover img,.service-card:hover img{transform:scale(1.06)}
+.button{position:relative;overflow:hidden}.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}@keyframes rip{to{transform:scale(4);opacity:0}}

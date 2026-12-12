@@ -944,3 +944,13 @@ a {
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal-up{opacity:1;transform:none}}
 
 .conversion-hero-media video{width:100%;height:100%;object-fit:cover;display:block;animation:heroZoom 18s ease-in-out infinite alternate}
+/* preview parity motion */
+.conversion-hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(2deg);animation:wordUp .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes wordUp{to{opacity:1;transform:none}}
+.work-card img{transition:transform .8s ease}.work-card:hover img{transform:scale(1.07)}
+.button,.contact-whatsapp{position:relative;overflow:hidden}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+.production-method ol{position:relative}.production-method ol::before{content:"";position:absolute;left:0;top:0;width:3px;height:var(--line,0%);background:linear-gradient(#c9a227,#25d366);transition:height .3s}
+dialog{animation:dlgIn .35s ease} @keyframes dlgIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@media(max-width:900px){.work-card img{transform:none}}
