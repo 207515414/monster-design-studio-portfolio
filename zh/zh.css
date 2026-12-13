@@ -1,26 +1,26 @@
 @font-face {
-  font-family: "Monster Noto Sans SC";
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
   src: url("../assets/fonts/noto-sans-sc-400.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Monster Noto Sans SC";
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
   src: url("../assets/fonts/noto-sans-sc-500.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Monster Noto Sans SC";
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
   src: url("../assets/fonts/noto-sans-sc-600.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Monster Noto Sans SC";
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
   src: url("../assets/fonts/noto-sans-sc-700.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
@@ -35,8 +35,8 @@
   --copper: #d38f67;
   --line: rgba(23, 32, 31, 0.18);
   --white: #fcfbf8;
-  --sans: "Monster Noto Sans SC", Arial, sans-serif;
-  --serif: "Monster Noto Sans SC", Arial, sans-serif;
+  --sans: "Monster SF Pro Text SC", Arial, sans-serif;
+  --serif: "Monster SF Pro Text SC", Arial, sans-serif;
   --max: 1240px;
 }
 * {
